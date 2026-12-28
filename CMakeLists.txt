@@ -32,7 +32,9 @@ set(SOURCE_FILES
         src/rpc.cpp
         src/rpc.h
         src/packet_io.cpp
-        src/packet_io.h)
+        src/packet_io.h
+        src/lobby.cpp
+        src/lobby.h)
 
 # Add executable target with source files listed in SOURCE_FILES variable
 add_library(nashira_steamworks ${SOURCE_FILES})
