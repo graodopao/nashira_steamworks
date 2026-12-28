@@ -25,11 +25,11 @@ namespace nashira {
         return true;
     }
 
-    void NetworkServer::update() {
+    void NetworkServer::process() {
         SteamAPI_RunCallbacks();
     }
 
-    void NetworkServer::shutdown() {
+    void NetworkServer::quit() {
         SteamAPI_Shutdown();
     }
 }

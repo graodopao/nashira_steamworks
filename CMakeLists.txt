@@ -22,12 +22,19 @@ endif()
 
 
 # Add main.cpp file of the project root directory as a source file
-set(SOURCE_FILES src/main.cpp
+set(SOURCE_FILES
         src/network_server.cpp
         src/network_server.h
         src/person_and_people.cpp
-        src/person_and_people.h)
+        src/person_and_people.h
+        src/networked_entity_manager.cpp
+        src/networked_entity_manager.h
+        src/rpc.cpp
+        src/rpc.h
+        src/packet_io.cpp
+        src/packet_io.h)
 
 # Add executable target with source files listed in SOURCE_FILES variable
-add_executable(nashira_steamworks ${SOURCE_FILES})
+add_library(nashira_steamworks ${SOURCE_FILES})
+target_include_directories(nashira_steamworks PUBLIC src)
 target_link_libraries(nashira_steamworks PRIVATE steamworks_sdk)

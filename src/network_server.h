@@ -5,8 +5,8 @@ namespace nashira {
     public:
         // ---- App flow ----
         static bool try_init(const char* app_id);
-        static void update();
-        static void shutdown();
+        static void process();
+        static void quit();
 
         
     };

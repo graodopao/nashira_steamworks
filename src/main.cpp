@@ -11,7 +11,7 @@ int main() {
         }
     }
 
-    nashira::NetworkServer::shutdown();
+    nashira::NetworkServer::quit();
 
 
     return 0;
