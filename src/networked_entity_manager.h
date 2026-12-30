@@ -23,10 +23,6 @@ namespace nashira {
             return NetworkIdentity(owner, ++id_counter);
         }
 
-        static void broadcast_function() {
-
-        }
-
     private:
         static uint64_t id_counter;
 
